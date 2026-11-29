@@ -72,7 +72,8 @@ mpv
 mtools
 mugshot
 net-tools
-network-manager-gnome
+network-manager-applet
+nm-connection-editor
 ntfs-3g
 openssl
 pipewire

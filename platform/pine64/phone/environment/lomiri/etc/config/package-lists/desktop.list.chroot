@@ -46,7 +46,8 @@ mousepad
 mpv
 mugshot
 net-tools
-network-manager-gnome
+network-manager-applet
+nm-connection-editor
 ofono
 ofono-scripts
 parted

@@ -40,7 +40,8 @@ linux-firmware-realtek
 mate-polkit
 mpv
 net-tools
-network-manager-gnome
+network-manager-applet
+nm-connection-editor
 ofono
 ofono-scripts
 parted
