@@ -43,7 +43,7 @@ rpi_conf=(
 )
 
 pine_conf=(
-  --debootstrap-options "--keyring=/usr/share/keyrings/ubuntu-archive-keyring.gpg --include=coreutils-from-gnu,gnu-coreutils,wget,mobile-tweaks-common --exclude=coreutils-from-uutils,rust-coreutils"
+  --debootstrap-options "--keyring=/usr/share/keyrings/ubuntu-archive-keyring.gpg --include=coreutils-from-gnu,gnu-coreutils,wget,mobile-tweaks-common,dbus-user-session --exclude=coreutils-from-uutils,rust-coreutils"
 )
 
 iso_conf=(
